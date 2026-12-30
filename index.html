@@ -1,0 +1,91 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PhishGuard AI - URL Security Scanner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🛡️ PhishGuard AI</h1>
+        <p>AI-Based Phishing Detection System</p>
+    </header>
+
+    <section class="hero">
+        <h2>Stay Safe from Fake Links!</h2>
+
+        <p>
+            Check suspicious URLs before visiting them.
+            Protect yourself from phishing attacks.
+        </p>
+
+        <div class="scanner">
+            <input
+                type="text"
+                id="urlInput"
+                placeholder="Paste your website URL here..."
+            >
+            <button onclick="clearResult()">Clear</button>
+            <button onclick="scanURL()">Scan URL</button>
+            <div id="result"></div>
+            <div class="scan-counter">
+                <div class="statistics">
+    <div>
+        <h3>Safe URLs</h3>
+        <p id="safeCount">0</p>
+    </div>
+
+    <div>
+        <h3>Suspicious URLs</h3>
+        <p id="suspiciousCount">0</p>
+    </div>
+</div>
+    <h3>Total URLs Scanned</h3>
+    <p id="totalScans">0</p>
+</div>
+            <button onclick="downloadReport()">Download Report</button>
+        </div>
+
+        <div class="history-section">
+    <h2>Scan History</h2>
+    <ul id="historyList">
+        <li id="emptyMessage">No scan history yet.</li>
+    </ul>
+    <button onclick="clearHistory()">Clear History</button>
+</div>
+    </section>
+
+    <section class="features">
+        <h2>Our Security Features</h2>
+
+        <div class="feature-box">
+            <h3>🔍 URL Analysis</h3>
+            <p>Analyzes URL structure and suspicious patterns.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>🤖 AI Detection</h3>
+            <p>Uses machine learning to identify phishing URLs.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>🔒 Online Safety</h3>
+            <p>Helps users identify potentially dangerous links.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 PhishGuard AI | Stay Alert. Stay Safe.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
